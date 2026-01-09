@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student GWA Calculator</title>
+
+    <!-- PyScript -->
+    <link rel="stylesheet" href="https://pyscript.net/latest/pyscript.css" />
+    <script type="module" src="https://pyscript.net/releases/2024.3.1/core.js"></script>
+
+    <style>
+        /* General */
+        * { box-sizing: border-box; }
+
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #D9D4C8;
+            color: #24201D;
+            line-height: 1.6;
+        }
+
+        h1, h2, h3 {
+            color: #792E29;
+            margin: 0 0 10px 0;
+        }
+
+        p {
+            margin-bottom: 15px;
+            color: #24201D;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 6px;
+            font-weight: 500;
+            color: black;
+        }
+
+        input, select, button {
+            background: white;
+            border: 1px solid #565538;
+            color: #24201D;
+            padding: 10px 14px;
+            border-radius: 10px;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            margin-bottom: 15px;
+        }
+
+        input, select { width: 100%; }
+        button:hover, select:hover, input:hover {
+            border-color: #792E29;
+            cursor: pointer;
+        }
+
+        nav {
+            background: #24201D;
+            padding: 16px 32px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav a {
+            color: #D9D4C8;
+            text-decoration: none;
+            margin-left: 22px;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+
+        nav a:hover { color: #792E29; }
+
+        .brand { font-size: 1.4rem; font-weight: bold; color: white;}
+
+        .card {
+            background: #ABA38F;
+            border-radius: 16px;
+            padding: 40px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+            margin: 40px auto;
+            max-width: 700px;
+        }
+
+        .text {
+            margin-top: 20px;
+            font-size: 20px;
+            font-weight: bold;
+            text-align: center;
+            color: white;
+            padding: 12px;
+            border-radius: 10px;
+        }
+
+        .gwabox { display: none; }
+
+
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            font-size: 0.9rem;
+            color: #565538;
+            background: #ABA38F;
+            margin-top: 40px;
+            border-top: 1px solid #565538;
+        }
+    </style>
+</head>
+<body>
+
+<nav>
+    <span class="brand">School</span>
+    <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="gwa.html">GWA Calculator</a>
+        <a href="clubs.html">Clubs</a>
+    </div>
+</nav>
+
+<div class="card">
+    <h2>Student GWA Calculator</h2>
+
+    <label>Student Name</label>
+    <input type="text" id="name" placeholder="Enter your name">
+
+    <label>Grade Level</label>
+    <input type="text" id="level" placeholder="Enter grade level">
+
+    <label>English</label>
+    <input type="number" id="num1">
+
+    <label>Math</label>
+    <input type="number" id="num2">
+
+    <label>Science</label>
+    <input type="number" id="num3">
+
+    <label>Filipino</label>
+    <input type="number" id="num4">
+
+    <label>Physical Education</label>
+    <input type="number" id="num5">
+
+    <label>ICT</label>
+    <input type="number" id="num6">
+
+    <button py-click="operation">Calculate GWA</button>
+</div>
+
+<div class="card gwabox" id="gwabox">
+    <div id="text" class="text"></div>
+</div>
+
+<footer>
+    <p>ATENEO</p>
+</footer>
+
+<script type="py" src="main.py"></script>
+</body>
+</html>
